@@ -1,4 +1,4 @@
-  
+   
 
 class parent;                  // Parent class declaration  
 
