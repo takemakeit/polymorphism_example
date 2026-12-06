@@ -5,7 +5,7 @@ class parent;                  // Parent class declaration
     $display("Drive parent");  // Displays parent message
   endtask                      // Ends send task 
  
-endclass                      // Ends parent class
+endclass                      // Ends parent class 
 
 
 class child extends parent;    // Child class inherits parent class
