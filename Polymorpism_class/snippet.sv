@@ -3,7 +3,7 @@ class parent;                  // Parent class declaration
 
   virtual task send();         // Virtual task allows runtime polymorphism
     $display("Drive parent");  // Displays parent message
-  endtask                      // Ends send task
+  endtask                      // Ends send task 
 
 endclass                      // Ends parent class
 
